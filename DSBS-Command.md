@@ -27,5 +27,7 @@ DEFAULT Values
 If command is called like so "./dsbs" or "dsbs" if installed on system.
 
 -op=build
+
 -s=solution.json
+
 -p=
