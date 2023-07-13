@@ -3,11 +3,11 @@ dsbs -op=[build/clean] -s=[solution file] -p=[project name] -v -h
 -op ~ This flag for operations and there are currently only
       2 different states to this flag
 
-      1. build ~ If this is specified it will build the entire solution
-         unless the -p flag is specified
+1. build ~ If this is specified it will build the entire solution
+           unless the -p flag is specified
 
-      2. clean ~ If this is specified it will clean the entire solution
-         unless the -p flag is specified
+2. clean ~ If this is specified it will clean the entire solution
+           unless the -p flag is specified
 
 -s ~ This flag allows for the user to select a different solution file
      from the current directory. If not used dsbs assumes the solution
